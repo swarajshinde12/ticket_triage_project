@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+datasets
+transformers
+torch
+accelerate
+fastapi
+uvicorn
+streamlit
+joblib
